@@ -14,7 +14,7 @@ A smart automated solar panel cleaning robot that uses a rack-and-pinion mechani
 # 4. Components Used
 - Arduino Uno/ Raspberry pi 5G
 - 60 RPM DC Geared Motor
-- Motor Driver
+- Motor Driver/ cnc Shield
 - IR Sensors
 - Submersible Water Pump
 - Roller Brush
